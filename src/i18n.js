@@ -12,15 +12,15 @@ const SCRAMBLE_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#$%&/";
 
 const translations = {
   en: {
-    "doc.title": "Andréas Bodin — Developer, Designer, CTO",
+    "doc.title": "Andréas Bodin — Developer, Designer, Co-founder",
     "nav.practice": "Practice",
     "nav.work": "Work",
     "hero.eyebrow": "Portfolio — 2026&ensp;/&ensp;Based in France",
     "hero.roles":
-      "<span>DEV</span> — Web developer&ensp;·&ensp;<span>DSN</span> — UI/UX designer&ensp;·&ensp;<span>CTO</span> — Andoxa",
+      "<span>DEV</span> — Web developer&ensp;·&ensp;<span>DSN</span> — UI/UX designer&ensp;·&ensp;<span>DIR</span> — Völund",
     "hero.scroll": "Scroll ↓",
     manifesto:
-      "I build products end to end — the code, the interface, and the company around both. Three internships taught me how teams ship. <em>Andoxa</em> is teaching me how companies are built.",
+      "I build products end to end — the code, the interface, and the company around both. Three internships taught me how teams ship. <em>Andoxa</em> taught me how companies are built. <em>Völund</em> is where I put it all to work.",
     "practice.title": "Three hats,<br />one craft.",
     "role.dev.name": "Engineering",
     "role.dev.desc":
@@ -28,21 +28,21 @@ const translations = {
     "role.dsn.desc":
       "UI/UX from first wireframe to living design system. I design the interfaces I build, so nothing gets lost in the handoff.",
     "role.cto.desc":
-      "Technical leadership at Andoxa — architecture, roadmap and the hundred decisions that live between the lines of code.",
-    "andoxa.eyebrow": "Currently — 2025 → now",
+      "Technical direction, first at Andoxa, now at Völund — architecture, roadmap and the hundred decisions that live between the lines of code.",
+    "volund.eyebrow": "Currently — 2026 → now",
     "andoxa.role": "Co-founder &amp; CTO",
-    "andoxa.desc":
-      "I lead product and engineering at Andoxa, a B2B SaaS built on French public data — and I write all of it: two full product generations, from the first architecture diagram to production. Building a company turned out to be the deepest design problem I've found.",
-    "andoxa.v1": "V1 source — Ciel ↗",
+    "volund.role": "Co-founder",
+    "volund.desc":
+      "Two of us run Völund, a forge for custom websites. You describe your trade, you see your site, and you pay once you approve it. I handle the making: the method that produces each site, and the checks it passes before anyone sees it.",
     "work.index": "Selected work",
     "work.title": "Built, shipped,<br />documented.",
     "work.01.desc":
-      "Gov-data enrichment for B2B prospecting. Next.js 16, Convex, Clerk, an AI planning agent with hard cost caps, and GDPR-by-design data machinery. In production.",
+      "The second generation of a B2B prospecting product, built solo: Next.js 16, Convex, Clerk, an AI planning agent with hard cost caps, and GDPR-by-design data machinery. Handed over in August 2026.",
     "work.02.desc":
       "A year of solo product engineering, source-visible: multi-tenant CRM on Postgres row-level security, Stripe billing, 29 Playwright suites, ~141k lines of TypeScript.",
     "work.03.name": "Agent orchestration platform",
     "work.03.desc":
-      "Personal infrastructure that runs Claude Code jobs across my repos: disposable git worktrees, deterministic verify gates, multi-terminal SSE streaming, voice input. ~79k lines of TypeScript, a quarter of it tests.",
+      "Personal infrastructure that ran Claude Code jobs across my repos in 2026: disposable git worktrees, deterministic verify gates, multi-terminal SSE streaming, voice input. ~79k lines of TypeScript, a quarter of it tests.",
     "work.live": "Live ↗",
     "work.private": "Private",
     "work.oss": "Open source — production patterns:",
@@ -56,15 +56,15 @@ const translations = {
   },
 
   fr: {
-    "doc.title": "Andréas Bodin — Développeur, designer, CTO",
+    "doc.title": "Andréas Bodin — Développeur, designer, co-fondateur",
     "nav.practice": "Savoir-faire",
     "nav.work": "Projets",
     "hero.eyebrow": "Portfolio — 2026&ensp;/&ensp;Basé en France",
     "hero.roles":
-      "<span>DEV</span> — Développeur web&ensp;·&ensp;<span>DSN</span> — Designer UI/UX&ensp;·&ensp;<span>CTO</span> — Andoxa",
+      "<span>DEV</span> — Développeur web&ensp;·&ensp;<span>DSN</span> — Designer UI/UX&ensp;·&ensp;<span>DIR</span> — Völund",
     "hero.scroll": "Défiler ↓",
     manifesto:
-      "Je construis des produits de bout en bout — le code, l'interface, et l'entreprise qui les porte. Trois stages m'ont appris comment une équipe livre un produit. <em>Andoxa</em> m'apprend comment on bâtit une entreprise.",
+      "Je construis des produits de bout en bout — le code, l'interface, et l'entreprise qui les porte. Trois stages m'ont appris comment une équipe livre un produit. <em>Andoxa</em> m'a appris comment on bâtit une entreprise. <em>Völund</em> est là où je mets tout cela en pratique.",
     "practice.title": "Trois casquettes,<br />un seul métier.",
     "role.dev.name": "Ingénierie",
     "role.dev.desc":
@@ -72,21 +72,21 @@ const translations = {
     "role.dsn.desc":
       "UI/UX, du premier wireframe au design system vivant. Je conçois les interfaces que je code — rien ne se perd entre les deux.",
     "role.cto.desc":
-      "Direction technique chez Andoxa — l'architecture, la roadmap, et la centaine de décisions qui se prennent entre les lignes de code.",
-    "andoxa.eyebrow": "Actuellement — 2025 → aujourd'hui",
+      "La direction technique, chez Andoxa d'abord, chez Völund aujourd'hui — l'architecture, la roadmap, et la centaine de décisions qui se prennent entre les lignes de code.",
+    "volund.eyebrow": "Actuellement — 2026 → aujourd'hui",
     "andoxa.role": "Co-fondateur &amp; CTO",
-    "andoxa.desc":
-      "Je pilote le produit et la technique chez Andoxa, un SaaS B2B construit sur la donnée publique française — et j'en écris chaque ligne&nbsp;: deux générations complètes du produit, du premier schéma d'architecture à la mise en production. Construire une entreprise s'est révélé être le problème de design le plus profond que j'aie rencontré.",
-    "andoxa.v1": "Code de la V1 — Ciel ↗",
+    "volund.role": "Co-fondateur",
+    "volund.desc":
+      "À deux, nous tenons Völund, une forge de sites sur mesure. Vous décrivez votre activité, vous voyez votre site, et vous payez une fois qu'il vous convient. Je m'occupe de la fabrication&nbsp;: la méthode qui produit chaque site, et les vérifications qu'il passe avant d'être montré.",
     "work.index": "Projets choisis",
     "work.title": "Construit, livré,<br />documenté.",
     "work.01.desc":
-      "Enrichissement de données publiques pour la prospection B2B. Next.js 16, Convex, Clerk, un agent de planification IA aux coûts plafonnés, et une gestion des données pensée RGPD dès la conception. En production.",
+      "La deuxième génération d'un produit de prospection B2B, que j'ai développée seul&nbsp;: Next.js 16, Convex, Clerk, un agent de planification IA aux coûts plafonnés, et une gestion des données pensée RGPD dès la conception. Transmise en août 2026.",
     "work.02.desc":
       "Un an d'ingénierie produit en solo, code consultable&nbsp;: CRM multi-tenant sur du row-level security Postgres, facturation Stripe, 29 suites Playwright, ~141k lignes de TypeScript.",
     "work.03.name": "Plateforme d'orchestration d'agents",
     "work.03.desc":
-      "L'infrastructure personnelle qui exécute des jobs Claude Code sur mes repos&nbsp;: worktrees git jetables, gates de vérification déterministes, streaming SSE multi-terminaux, commande vocale. ~79k lignes de TypeScript, dont un quart de tests.",
+      "L'infrastructure personnelle qui a exécuté des jobs Claude Code sur mes repos en 2026&nbsp;: worktrees git jetables, gates de vérification déterministes, streaming SSE multi-terminaux, commande vocale. ~79k lignes de TypeScript, dont un quart de tests.",
     "work.live": "En ligne ↗",
     "work.private": "Privé",
     "work.oss": "Open source — patterns de production&nbsp;:",
